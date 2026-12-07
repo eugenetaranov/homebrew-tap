@@ -5,20 +5,20 @@
 class Yardo < Formula
   desc "Set up a Linux dev machine for you and your AI agents"
   homepage "https://github.com/eugenetaranov/yardo"
-  version "0.49.0"
+  version "0.50.0"
   license "MIT"
   depends_on :linux
 
   if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-    url "https://github.com/eugenetaranov/yardo/releases/download/v0.49.0/yardo_0.49.0_linux_amd64.tar.gz"
-    sha256 "f75882f8a1020a63d7563fce1b37d9f0d4232c784813fa94b7583613d978f2ee"
+    url "https://github.com/eugenetaranov/yardo/releases/download/v0.50.0/yardo_0.50.0_linux_amd64.tar.gz"
+    sha256 "f16042bc4175fd6aec316530eeae554dcd0a22ef9d79cb956ab4aad6e4eef91c"
     define_method(:install) do
       bin.install "yardo"
     end
   end
   if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-    url "https://github.com/eugenetaranov/yardo/releases/download/v0.49.0/yardo_0.49.0_linux_arm64.tar.gz"
-    sha256 "4e90a53bbc037018523c6a2362dd8b27e56a16ebe5b95e375deaf75b8c8270e0"
+    url "https://github.com/eugenetaranov/yardo/releases/download/v0.50.0/yardo_0.50.0_linux_arm64.tar.gz"
+    sha256 "b1102136435d736fe5a2216756188e3ccfa9a96e0c45f05d150b0ab7ab03f488"
     define_method(:install) do
       bin.install "yardo"
     end
