@@ -5,21 +5,21 @@
 class Yardo < Formula
   desc "Set up a Linux dev machine, or your Mac, for you and your AI agents"
   homepage "https://github.com/eugenetaranov/yardo"
-  version "0.60.0"
+  version "0.61.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eugenetaranov/yardo/releases/download/v0.60.0/yardo_0.60.0_darwin_amd64.tar.gz"
-      sha256 "8addc844d1271a0be88e0cbe6f7b9868918128f85a6c6aad9d3b97762a4aab24"
+      url "https://github.com/eugenetaranov/yardo/releases/download/v0.61.0/yardo_0.61.0_darwin_amd64.tar.gz"
+      sha256 "5d36197a7522cd0da1708b8dd69d929120cc10b66462b0f2e61d180a472994ed"
 
       define_method(:install) do
         bin.install "yardo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eugenetaranov/yardo/releases/download/v0.60.0/yardo_0.60.0_darwin_arm64.tar.gz"
-      sha256 "307b7297d467e233da66bbd19c6271292331696464740c2eb7afe646ebf6ad5a"
+      url "https://github.com/eugenetaranov/yardo/releases/download/v0.61.0/yardo_0.61.0_darwin_arm64.tar.gz"
+      sha256 "3faf08f56559bd2bbabb59a14eb3a446bf6629c088db31e5cf2d472e121e9025"
 
       define_method(:install) do
         bin.install "yardo"
@@ -29,15 +29,15 @@ class Yardo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eugenetaranov/yardo/releases/download/v0.60.0/yardo_0.60.0_linux_amd64.tar.gz"
-      sha256 "859ee3eb5507345c33090a2156343b765131dfb7dddb0b0b99dbad0f1a32b166"
+      url "https://github.com/eugenetaranov/yardo/releases/download/v0.61.0/yardo_0.61.0_linux_amd64.tar.gz"
+      sha256 "d1baa445a1b1b59e6dcac195a5c1d41dbb5fb11af777cddfc81cb627d8b3eda7"
       define_method(:install) do
         bin.install "yardo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eugenetaranov/yardo/releases/download/v0.60.0/yardo_0.60.0_linux_arm64.tar.gz"
-      sha256 "63d69d36169f82e97686f3bfcb61762000fe833c2894dcf4b0cd93296df704fc"
+      url "https://github.com/eugenetaranov/yardo/releases/download/v0.61.0/yardo_0.61.0_linux_arm64.tar.gz"
+      sha256 "a3b25b9676787922240b5e8bf2b79fdc3e87503827b5bdbfd3c73e8f34e0a283"
       define_method(:install) do
         bin.install "yardo"
       end
