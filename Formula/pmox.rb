@@ -5,23 +5,23 @@
 class Pmox < Formula
   desc "Multipass-style CLI for launching and managing VMs on Proxmox VE"
   homepage "https://github.com/eugenetaranov/pmox"
-  version "0.52.1"
+  version "0.53.0"
   license "MIT"
 
   depends_on "go" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eugenetaranov/pmox/releases/download/v0.52.1/pmox_0.52.1_darwin_amd64.tar.gz"
-      sha256 "f2aed49a486d55af959d405f965dc21742a0ef6156f63584071f8a66fcaae3d4"
+      url "https://github.com/eugenetaranov/pmox/releases/download/v0.53.0/pmox_0.53.0_darwin_amd64.tar.gz"
+      sha256 "0e8a3d7f30924391ca220c63d0f1db1ab21549d2eb7536db584e89eb664b53cf"
 
       define_method(:install) do
         bin.install "pmox"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eugenetaranov/pmox/releases/download/v0.52.1/pmox_0.52.1_darwin_arm64.tar.gz"
-      sha256 "5d46437451ee56ce560d7400d72c7b451fb0ea457e135838470e988caf11b39e"
+      url "https://github.com/eugenetaranov/pmox/releases/download/v0.53.0/pmox_0.53.0_darwin_arm64.tar.gz"
+      sha256 "575ce87a5e73784ced9af214cadf96ec0918c10ae5eaa874e397da1af7bb4915"
 
       define_method(:install) do
         bin.install "pmox"
@@ -31,15 +31,15 @@ class Pmox < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eugenetaranov/pmox/releases/download/v0.52.1/pmox_0.52.1_linux_amd64.tar.gz"
-      sha256 "dac5f7e46420de7b021fbaa32597d562f8f171cd6d729d49d252872eca94113f"
+      url "https://github.com/eugenetaranov/pmox/releases/download/v0.53.0/pmox_0.53.0_linux_amd64.tar.gz"
+      sha256 "dc5656c7b02d13bfa186e2929287fdc5159e130726f1770a77c4f7912e0e51a7"
       define_method(:install) do
         bin.install "pmox"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eugenetaranov/pmox/releases/download/v0.52.1/pmox_0.52.1_linux_arm64.tar.gz"
-      sha256 "06d86202fc4dacc624d9e0b2672244a17f5a68c4082135c688aa1f05be408b6c"
+      url "https://github.com/eugenetaranov/pmox/releases/download/v0.53.0/pmox_0.53.0_linux_arm64.tar.gz"
+      sha256 "d99ab220e61c2b3cf85c177aa76378322d18a89a4fb8a740e13fbe0c5aa42bb2"
       define_method(:install) do
         bin.install "pmox"
       end
