@@ -5,23 +5,23 @@
 class Ssmsearch < Formula
   desc "AWS SSM Parameter Store CLI with fuzzy search and caching"
   homepage "https://github.com/eugenetaranov/ssmsearch"
-  version "0.1.10"
+  version "0.1.11"
   license "MIT"
 
   depends_on "go" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eugenetaranov/ssmsearch/releases/download/v0.1.10/ssmsearch_0.1.10_darwin_amd64.tar.gz"
-      sha256 "9e0190876ded344de154c78e2accd03567b895c0845590a7c5a8b42de7368688"
+      url "https://github.com/eugenetaranov/ssmsearch/releases/download/v0.1.11/ssmsearch_0.1.11_darwin_amd64.tar.gz"
+      sha256 "c01a5ee6dc543650b27ac0897b1160f60e2a301f881ceca93a13c58d03f28cd7"
 
       define_method(:install) do
         bin.install "ssmsearch"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eugenetaranov/ssmsearch/releases/download/v0.1.10/ssmsearch_0.1.10_darwin_arm64.tar.gz"
-      sha256 "8a5c012888938f40a16d143acca23ef14eb9242d0cea34ebed01f49e277965e7"
+      url "https://github.com/eugenetaranov/ssmsearch/releases/download/v0.1.11/ssmsearch_0.1.11_darwin_arm64.tar.gz"
+      sha256 "3757ffa5691f4ed54661e003d562da81a35f267d6e4066df4cce8f25df36e49e"
 
       define_method(:install) do
         bin.install "ssmsearch"
@@ -31,15 +31,15 @@ class Ssmsearch < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eugenetaranov/ssmsearch/releases/download/v0.1.10/ssmsearch_0.1.10_linux_amd64.tar.gz"
-      sha256 "ebf096359329d8f8a98da44fc6da57330a30d773f616c887d888bc2be22d2892"
+      url "https://github.com/eugenetaranov/ssmsearch/releases/download/v0.1.11/ssmsearch_0.1.11_linux_amd64.tar.gz"
+      sha256 "11f77ce15d5811565a6bedf100457f9d943ba8370f2688d26098f1e8cc76d192"
       define_method(:install) do
         bin.install "ssmsearch"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eugenetaranov/ssmsearch/releases/download/v0.1.10/ssmsearch_0.1.10_linux_arm64.tar.gz"
-      sha256 "57c4e3c3d320aabd69e4eccd1dd629790f15018f5fc61caa6363590767af1c0e"
+      url "https://github.com/eugenetaranov/ssmsearch/releases/download/v0.1.11/ssmsearch_0.1.11_linux_arm64.tar.gz"
+      sha256 "05ee761d5db0c3c5fc8b61b0510e970c4590c30cdb1cd9d5959a7400b515685f"
       define_method(:install) do
         bin.install "ssmsearch"
       end
