@@ -11,7 +11,7 @@ class Yardo < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/eugenetaranov/yardo/releases/download/v0.68.0/yardo_0.68.0_darwin_amd64.tar.gz"
-      sha256 "8793f3635ab2091a60c920c262cd5bddbab46e3292cffe20abd68a572ddf7d32"
+      sha256 "b98710814142e3719205cd6c71e98fc704a6818cf5843062ce4dfa5eec1e28e7"
 
       define_method(:install) do
         bin.install "yardo"
@@ -19,7 +19,7 @@ class Yardo < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/eugenetaranov/yardo/releases/download/v0.68.0/yardo_0.68.0_darwin_arm64.tar.gz"
-      sha256 "2036660be3a547b92a701a9358329a3e9edfb3bd70a7f9156b14bc4c8f7a7c3a"
+      sha256 "d48d91211b2fca440a21e6f5924d31bcb7d49ae35345479ec340b8377eeeee3b"
 
       define_method(:install) do
         bin.install "yardo"
@@ -30,14 +30,14 @@ class Yardo < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/eugenetaranov/yardo/releases/download/v0.68.0/yardo_0.68.0_linux_amd64.tar.gz"
-      sha256 "4b44723792267c14e9cae427a6b84d84021ef3ffb0200471ec815bc47e8d8744"
+      sha256 "20fc4c57071930eaed2f59aba8c67230451bb5c94170654a5bc1e000ebcca334"
       define_method(:install) do
         bin.install "yardo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/eugenetaranov/yardo/releases/download/v0.68.0/yardo_0.68.0_linux_arm64.tar.gz"
-      sha256 "e472c5d589e1eadec8ad31326f4eb6d73af0c3036fcfa1acd60ae01e6619b62b"
+      sha256 "1307b9d03f8d819d925b0dba04257ae2e75d07e8ade6b3e4ff7fbce7ed2aa97d"
       define_method(:install) do
         bin.install "yardo"
       end
